@@ -10,9 +10,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square&labelColor=0d0b21)](https://opensource.org/licenses/MIT)
 
 An enterprise-grade, high-performance capability showcase and interactive dashboard for an AI & Full-Stack Engineer. Designed with a futuristic dark aesthetic, glassmorphic UI elements, dynamic signal pathways, and premium interactive terminals. Built with React 19, Vite, Tailwind CSS, and Framer Motion.
-
-🔗 **[Live Production Deployment](https://portfolio-ai-engineer.vercel.app/)**  
-🔗 **[GitHub Source Repository](https://github.com/rakeshchinni77/portfolio-ai-engineer)**
+  
+🔗 **[GitHub Source Repository](https://github.com/JallaShalini/portfolio-ai-engineer)**
 
 ---
 
